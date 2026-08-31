@@ -1,5 +1,15 @@
 # AI Passport Voice Agent
 
+<p align="center">
+  <a href="./assets/ai-passport-device.webp">
+    <img
+      src="./assets/ai-passport-device.webp"
+      alt="AI Passport hardware running a custom interface"
+      width="480"
+    />
+  </a>
+</p>
+
 AI Passport 随身语音助手的产品、交互、系统架构、设备固件、云端
 Subagent、安全、服务选型、成本和测试方案。
 
